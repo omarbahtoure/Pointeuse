@@ -1,4 +1,4 @@
-# Pointeuse — suivi des heures de travail (PWA)
+# Pointeuse : suivi des heures de travail (PWA)
 
 **Démo : [pointeuse-psi.vercel.app](https://pointeuse-psi.vercel.app)**
 
@@ -15,7 +15,7 @@ Application web installable (PWA) pour **pointer ses heures d'arrivée et de dé
 
 ## Choix techniques
 
-- **Zéro framework, zéro build** : HTML, CSS et JavaScript natifs dans un seul fichier — chargement instantané, maintenance minimale.
+- **Zéro framework, zéro build** : HTML, CSS et JavaScript natifs dans un seul fichier, pour un chargement instantané, maintenance minimale.
 - **PWA** : `manifest.json` (mode standalone, icônes 192/512), `sw.js` (cache versionné, activation immédiate des mises à jour).
 - **Robustesse** : détection d'un `localStorage` indisponible (navigation privée, stockage bloqué) avec message clair.
 - **Déploiement** : statique sur Vercel (`vercel.json`).
@@ -33,6 +33,6 @@ Le service worker nécessite `localhost` ou HTTPS.
 
 HTML · CSS · JavaScript · Service Worker · Web App Manifest · jsPDF · Vercel
 
----
+## Auteur
 
-**Oumar Bah Touré** — Software & AI Engineer · [Portfolio](https://www.bahoumartoure.com) · [LinkedIn](https://www.linkedin.com/in/bahoumartoure)
+**Oumar Bah Touré**, Software & AI Engineer : [Portfolio](https://www.bahoumartoure.com) · [LinkedIn](https://www.linkedin.com/in/bahoumartoure)
